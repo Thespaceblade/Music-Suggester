@@ -1,48 +1,27 @@
+<h1 align="center">Music Suggester</h1>
 
-#Music Suggester#
+<p align="center">Tell it how you feel. It picks the song.</p>
 
-Project Overview
+<img src=".github/images/banner.png" width="100%" alt="Music Suggester">
 
-Music Suggester is a sentiment-based music recommendation system that suggests songs based on a user’s mood. It analyzes text input, detects the emotional tone, and fetches relevant songs from a dataset or Spotify’s API.
+A small desktop app that reads a phrase like "feeling calm tonight", works out the mood, and suggests a matching song from a dataset of 114,000 tracks.
 
-Features
+## How it works
 
-Sentiment Analysis: Detects emotions from user input (Happy, Sad, Relaxed, Motivated).
-Song Recommendation: Matches moods with appropriate songs.
-Spotify API Integration: Dynamically fetches songs from Spotify.
-Graphical User Interface (GUI): Uses Tkinter for an interactive experience.
-🛠️ Installation & Setup
+1. You type how you're feeling into a Tkinter window.
+2. Keywords in the phrase sort it into a mood: happy, sad, relaxed or motivated.
+3. Every track in the dataset is labeled with a mood from its audio features.
+4. The app picks a random track that matches yours.
 
-1️⃣ Clone the Repository
- git clone https://github.com/Thespaceblade/Music-Suggester.git
- cd Music-Suggester
-2️⃣ Set Up a Virtual Environment (Recommended)
-python -m venv .venv
-source .venv/bin/activate  # MacOS/Linux
-.venv\Scripts\activate    # Windows
-3️⃣ Install Dependencies
-pip install -r requirements.txt
-4️⃣ Set Up Spotify API Credentials
-Create a .env file in the root folder and add:
-SPOTIPY_CLIENT_ID='your_client_id'
-SPOTIPY_CLIENT_SECRET='your_client_secret'
-⚠️ Never expose your API credentials in public repositories! Use .gitignore to exclude the .env file.
-5️⃣ Run the Application
+## Run it
+
+```bash
+git clone https://github.com/Thespaceblade/Music-Suggester.git
+cd "Music-Suggester/ML Project Music"
+pip install pandas
 python Music_Suggester.py
+```
 
-🎨 How It Works
-User Input: Enter a phrase describing your mood.
-Sentiment Analysis: The script classifies the mood.
-Song Matching:
-If a local dataset is used, it finds a song that matches the sentiment.
-If Spotify API is enabled, it fetches new songs dynamically.
-Recommendation: The selected song is displayed.
+## Built with
 
-
-Python, 
-Spotipy (Spotify API), 
-Tkinter (GUI),  
-pandas (Data Handling), 
-dotenv (Environment Variables)
-
-
+Python, pandas and Tkinter.
