@@ -1,8 +1,10 @@
-<h1 align="center">Music Suggester</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="Music Suggester: tell it how you feel and it picks the song">
+</picture>
 
 <p align="center">Tell it how you feel. It picks the song.</p>
-
-<img src=".github/images/banner.png" width="100%" alt="Music Suggester">
 
 A small desktop app that reads a phrase like "feeling calm tonight", works out the mood, and suggests a matching song from a dataset of 114,000 tracks.
 
